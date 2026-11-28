@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechNova 2026 | Event Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 class="fest-name">TechSitara 2026</h1>
+    <p class="fest-tagline">The annual college tech fest. Pick an event and save your seat.</p>
+  </header>
+
+  <main class="site-main">
+    <section class="form-card" aria-labelledby="form-title">
+      <h2 id="form-title">Register for an event</h2>
+
+      <form id="registrationForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Narayan Pareek" autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@college.edu" autocomplete="email">
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" autocomplete="tel">
+        </div>
+
+        <div class="field">
+          <label for="event">Event</label>
+          <select id="event" name="event">
+            <option value="">Select an event</option>
+            <option value="Hackathon">Hackathon</option>
+            <option value="Web Design Contest">Web Design Contest</option>
+            <option value="Robotics Challenge">Robotics Challenge</option>
+            <option value="Tech Quiz">Tech Quiz</option>
+          </select>
+        </div>
+
+        <fieldset class="field year-group">
+          <legend>Year</legend>
+          <label class="radio">
+            <input type="radio" name="year" value="1st"> 1st year
+          </label>
+          <label class="radio">
+            <input type="radio" name="year" value="2nd"> 2nd year
+          </label>
+        </fieldset>
+
+        <button type="submit" class="register-btn">Register</button>
+      </form>
+
+      <p id="message" class="message" role="alert" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 TechNova Tech Fest. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
